@@ -1,4 +1,4 @@
-# FAIR reimplementation of PFAS PBK model Westerhout et al. (2024)
+# FAIR reimplementation of the PFAS PBK model of Westerhout et al. (2024)
 
 [![Validate](https://img.shields.io/github/actions/workflow/status/fair-pbk/pbk-pfas-westerhout-2024/validate.yml?label=validate)](https://github.com/fair-pbk/pbk-pfas-westerhout-2024/actions/workflows/validate.yml)
 
