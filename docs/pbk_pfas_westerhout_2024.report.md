@@ -186,7 +186,7 @@
 | QKC           | fraction cardiac output going to kidney                                                 | dimensionless | http://purl.obolibrary.org/obo/PBPKO_00027 |
 | QfilC         | fraction of kidney plasma flow to filtrate                                              | dimensionless | http://purl.obolibrary.org/obo/PBPKO_00511 |
 | QSkC          | fraction cardiac output going to skin                                                   | dimensionless | http://purl.obolibrary.org/obo/PBPKO_00037 |
-| QGC           | fraction of cardiac output going to gut and the liver via portal vein                   | dimensionless | *not specified*                            |
+| QGC           | fraction of cardiac output going to gut and the liver via portal vein                   | dimensionless | http://purl.obolibrary.org/obo/PBPKO_00055 |
 | FBW           | Fraction of the BW covered by the sum of the compartments                               | L/kg          | *not specified*                            |
 | VLC           | fraction liver volume                                                                   | L/kg          | http://purl.obolibrary.org/obo/PBPKO_00078 |
 | VFC           | fraction fat volume                                                                     | L/kg          | http://purl.obolibrary.org/obo/PBPKO_00086 |
